@@ -1,0 +1,463 @@
+2024-11-10 16:04:34,017 - ERROR - []
+2024-11-10 16:04:34,082 - ERROR - []
+2024-11-10 16:05:24,131 - ERROR - []
+2024-11-10 16:05:24,143 - ERROR - []
+2024-11-10 16:05:24,350 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 16:05:24,379 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:05:24,383 - ERROR - []
+2024-11-10 16:05:24,401 - ERROR - []
+2024-11-10 16:05:24,613 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 16:05:24,633 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:05:24,639 - ERROR - []
+2024-11-10 16:05:24,655 - ERROR - []
+2024-11-10 16:05:31,808 - ERROR - []
+2024-11-10 16:05:31,867 - ERROR - []
+2024-11-10 16:05:31,869 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 16:05:32,812 - ERROR - []
+2024-11-10 16:05:32,843 - ERROR - []
+2024-11-10 16:05:33,287 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 16:05:33,321 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:16:10,045 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 16:16:10,077 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:16:10,319 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 16:16:10,342 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:16:18,036 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 16:16:19,494 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 16:16:19,530 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:48:23,915 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 16:48:23,948 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:48:24,205 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 16:48:24,230 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 16:48:32,486 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 16:48:34,134 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 16:48:34,173 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 17:34:56,029 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 17:34:56,060 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 17:34:56,061 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 17:34:56,317 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 17:34:56,340 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 17:34:56,341 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 17:35:04,146 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 17:35:05,711 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 17:35:05,789 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 17:35:05,791 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 18:07:59,691 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 18:07:59,725 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 18:07:59,727 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 18:08:00,222 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 18:08:00,244 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 18:08:00,245 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 18:08:13,294 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 18:38:00,611 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 18:38:00,649 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 18:38:00,651 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 19:47:23,005 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 19:47:23,033 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 19:47:23,034 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 19:47:23,474 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 19:47:23,495 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 19:47:23,495 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 19:47:35,222 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 19:48:12,235 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 19:48:12,270 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 19:48:12,272 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-10 19:55:41,075 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 19:55:41,445 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 19:55:41,468 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 19:55:41,498 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 19:55:41,499 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 19:55:41,978 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 19:55:41,994 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 19:55:42,020 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 19:55:42,021 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 19:55:54,509 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 19:55:54,596 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 20:00:43,965 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:00:47,396 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:00:47,435 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 20:00:47,474 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:00:47,475 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 114, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:02:35,791 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:02:36,143 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:02:36,165 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 20:02:36,196 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:02:36,197 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:02:36,658 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:02:36,674 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 20:02:36,698 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:02:36,699 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:02:48,921 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:02:49,001 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 20:13:13,827 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:13:22,980 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:13:23,013 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 20:13:23,051 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:13:23,053 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 114, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:16:42,468 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:16:42,846 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:16:42,869 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-10 20:16:42,905 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:16:42,906 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:16:43,395 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:16:43,408 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-10 20:16:43,433 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:16:43,434 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 131, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-10 20:16:55,669 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 139, in create_calidata
+    cali_df = pd.concat([cali_df, m_out], exc_info=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:16:55,764 - ERROR - Werte außerhalb des erlaubten Intervalls in 'Pressure AI' gefunden an den Indizes: [53, 54, 55, 56]. Erlaubtes Intervall ist (-100 - 2000).
+2024-11-10 20:17:04,296 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:17:12,735 - ERROR - Die Exception concat() got an unexpected keyword argument 'exc_info' wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 122, in create_calidata
+    vac_df = pd.concat([vac_df, m_out], exc_info=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: concat() got an unexpected keyword argument 'exc_info'
+2024-11-10 20:17:12,769 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-10 20:17:12,808 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-10 20:17:12,808 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+Traceback (most recent call last):
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Calibration.py", line 114, in create_calidata
+    tek_data = self.prepare_tek_df(tek_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Timo\Desktop\Bachelorarbeit\Python\Datahandling.py", line 60, in prepare_tek_df
+    tek_df = tek_df[Column_order]
+             ~~~~~~^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "c:\Users\Timo\Desktop\Bachelorarbeit\Python\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Timestamp'] not in index"
+2024-11-11 15:58:44,980 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-11 15:58:45,061 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 15:58:45,065 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-11 15:58:51,630 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-11 15:58:51,688 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 15:58:51,690 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-11 16:00:28,038 - ERROR - Fehler beim Konvertieren: 'Date'
+2024-11-11 16:00:28,047 - ERROR - Die Exception local variable 'timestamps' referenced before assignment wurde ausgelöst
+2024-11-11 16:00:41,709 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-11 16:00:41,848 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 16:00:41,858 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-11 16:18:26,847 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-11 16:18:26,928 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-30740.0", at position 5566. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 16:18:26,932 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-11 16:18:27,565 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-11 16:18:27,627 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-35040.0", at position 5136. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 16:18:27,629 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-11 16:18:45,753 - ERROR - Fehler beim Konvertieren: 'Date'
+2024-11-11 16:18:45,754 - ERROR - Die Exception local variable 'timestamps' referenced before assignment wurde ausgelöst
+2024-11-11 16:18:47,037 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-11 16:18:47,112 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception unconverted data remains when parsing with format "%Y_%m_%d %H_%M_%S": "-36970.0", at position 4943. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this. ausgelöst
+2024-11-11 16:18:47,114 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 12:32:30,730 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-13 12:32:30,814 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 12:32:30,816 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 12:32:31,568 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-13 12:32:31,632 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 12:32:31,634 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 12:32:57,094 - ERROR - Fehler beim Konvertieren: 'Date'
+2024-11-13 12:32:57,094 - ERROR - Die Exception local variable 'timestamps' referenced before assignment wurde ausgelöst
+2024-11-13 12:32:59,471 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-13 12:32:59,580 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 12:32:59,580 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 13:19:42,450 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2024-11-13 13:19:42,579 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 13:19:42,579 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 13:19:45,143 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2024-11-13 13:19:45,250 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 13:19:45,251 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2024-11-13 13:21:16,167 - ERROR - Fehler beim Konvertieren: 'Date'
+2024-11-13 13:21:16,167 - ERROR - Die Exception local variable 'timestamps' referenced before assignment wurde ausgelöst
+2024-11-13 13:21:23,003 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2024-11-13 13:21:23,098 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2024-11-13 13:21:23,099 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2025-02-10 15:58:23,461 - ERROR - ['NaN-Bereich von Index 5566 bis 7640 in Spalte R/Omiga']
+2025-02-10 15:58:23,490 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2025-02-10 15:58:23,491 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2025-02-10 15:58:24,179 - ERROR - ['NaN-Bereich von Index 5136 bis 5999 in Spalte R/Omiga']
+2025-02-10 15:58:24,201 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2025-02-10 15:58:24,202 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst
+2025-02-10 15:58:39,560 - ERROR - Fehler beim Konvertieren: 'Date'
+2025-02-10 15:58:39,560 - ERROR - Die Exception cannot access local variable 'timestamps' where it is not associated with a value wurde ausgelöst
+2025-02-10 15:58:41,034 - ERROR - ['NaN-Bereich von Index 4943 bis 5999 in Spalte R/Omiga', 'NaN-Bereich von Index 11338 bis 14177 in Spalte R/Omiga']
+2025-02-10 15:58:41,084 - ERROR - Beim Parsen der Zeitstempel in ein datetime Objekt wurde die exception ausgelöst
+2025-02-10 15:58:41,085 - ERROR - Die Exception "['Timestamp'] not in index" wurde ausgelöst

@@ -1,0 +1,23 @@
+{
+    "Calibrationrequired": true,
+    "A_Coefficients": [16835.08703214, 0.02902309, -0.00361234, 0.00000464, -0.62399914, 
+                        0.00060306, 0.00030583],
+    "B_Coefficients": [16841.4372, -0.00360213, 0.00000469, -0.58190423,
+                        0.00066188, 0.00033650],
+    "C_Coefficients": [2535, 0.28583094121556, 0.00009881],                            
+    "AP_filepath_rawdata": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Rohdaten VTD\\Rohdaten VTD\\H2O\\288 K\\Water_288K_AP.TXT",
+    "TEK_filepath_rawdata": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Rohdaten VTD\\Rohdaten VTD\\H2O\\288 K\\Water_288K_Tek.txt",
+    "Calibrationfluids": [
+        {
+            "Name": "H20",
+            "AP_Data": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Kolloquium\\Daten\\Kalibrierung\\Datensatz RUB\\Wasser\\AP",
+            "TeK_Data": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Kolloquium\\Daten\\Kalibrierung\\Datensatz RUB\\Wasser\\TeK"
+
+        },
+        {
+            "Name": "Vakuum",
+            "AP_Data": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Kolloquium\\Daten\\Kalibrierung\\Datensatz RUB\\Vakuum\\AP",
+            "TeK_Data": "C:\\Users\\Timo\\Desktop\\Bachelorarbeit\\Kolloquium\\Daten\\Kalibrierung\\Datensatz RUB\\Vakuum\\TeK"
+        }
+    ]
+}
